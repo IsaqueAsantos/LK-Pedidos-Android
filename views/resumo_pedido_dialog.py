@@ -89,7 +89,7 @@ class ResumoPedidoDialog(ft.Stack):
                     ft.Row(
                         alignment=ft.MainAxisAlignment.END,
                         controls=[
-                            ft.ElevatedButton(
+                            ft.Button(
                                 content=ft.Text(label_btn, weight=ft.FontWeight.BOLD, color=ft.Colors.WHITE),
                                 height=48,
                                 width=L(200),
@@ -153,7 +153,7 @@ class ResumoPedidoDialog(ft.Stack):
                                         controls=[
                                             ft.Text(item["nome"], weight=ft.FontWeight.BOLD),
                                             ft.Container(
-                                                padding=ft.padding.symmetric(vertical=2, horizontal=8),
+                                                padding=ft.Padding.symmetric(vertical=2, horizontal=8),
                                                 bgcolor=get_tag_color(item.get("categoria"), PRIMARY),
                                                 border_radius=20,
                                                 content=ft.Text(

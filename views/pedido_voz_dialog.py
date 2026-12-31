@@ -76,7 +76,7 @@ class PedidoVozDialog(ft.Stack):
             ft.Text('Diga a quantidade antes de cada item. Ex.: "dois Marlboro Box, '
                     'três Coca 600 e um Dunhill maço"', color=TEXT_MUTED),
         ]
-        self.botoes.controls = [ft.ElevatedButton(content=ft.Text("Concluir"), on_click=self._concluir)]
+        self.botoes.controls = [ft.Button(content=ft.Text("Concluir"), on_click=self._concluir)]
 
     def _ditar(self):
         campo = ft.TextField(multiline=True, min_lines=3, autofocus=True,
@@ -88,7 +88,7 @@ class PedidoVozDialog(ft.Stack):
             self._mostrar(campo.value or "")
             self.update()
 
-        self.botoes.controls = [ft.ElevatedButton(content=ft.Text("Entender pedido"), on_click=entender)]
+        self.botoes.controls = [ft.Button(content=ft.Text("Entender pedido"), on_click=entender)]
 
     async def _concluir(self, e):
         audio = self.gravador.parar()
@@ -113,7 +113,7 @@ class PedidoVozDialog(ft.Stack):
 
     def _erro(self, mensagem):
         self.corpo.controls = [ft.Text(mensagem)]
-        self.botoes.controls = [ft.ElevatedButton(content=ft.Text("Tentar de novo"), on_click=self._gravar_de_novo)]
+        self.botoes.controls = [ft.Button(content=ft.Text("Tentar de novo"), on_click=self._gravar_de_novo)]
 
     # ========= CONFERÊNCIA =========
     def _mostrar(self, texto):
@@ -126,7 +126,7 @@ class PedidoVozDialog(ft.Stack):
             self._add_linha(r)
         self.botoes.controls = [
             ft.TextButton(content=ft.Text("Gravar de novo"), on_click=self._gravar_de_novo),
-            ft.ElevatedButton(content=ft.Text("Adicionar ao carrinho"), on_click=self._confirmar),
+            ft.Button(content=ft.Text("Adicionar ao carrinho"), on_click=self._confirmar),
         ]
 
     def _add_linha(self, r):
