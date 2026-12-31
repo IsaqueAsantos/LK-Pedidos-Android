@@ -1,0 +1,12 @@
+[project]
+name = "lk-pedidos"
+version = "1.6.0"
+dependencies = ["flet", "pillow", "reportlab"]
+
+[tool.flet]
+product = "LK Pedidos"
+org = "com.lk"
+
+[tool.flet.app]
+module = "script"
+exclude = ["build", "dist", "exports", ".git"]

@@ -1,0 +1,954 @@
+[
+  {
+    "id": 1,
+    "nome": "Rothmans Internacional Blue",
+    "valor": 107.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_1_1777922013.webp"
+  },
+  {
+    "id": 2,
+    "nome": "Rothmans Sabor",
+    "valor": 97.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_2_1777922117.webp"
+  },
+  {
+    "id": 3,
+    "nome": "Rothmans Signature",
+    "valor": 90.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_3_1777922124.webp"
+  },
+  {
+    "id": 4,
+    "nome": "Rothmans Global",
+    "valor": 77.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_4_1777922969.webp"
+  },
+  {
+    "id": 5,
+    "nome": "Kent Access",
+    "valor": 127.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_5_1777922979.webp"
+  },
+  {
+    "id": 6,
+    "nome": "Lucky Strike Patterson",
+    "valor": 77.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_6_1777923265.webp"
+  },
+  {
+    "id": 7,
+    "nome": "Lucky Strike Tradicional",
+    "valor": 125.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_7_1777923000.webp"
+  },
+  {
+    "id": 8,
+    "nome": "Lucky Strike Fresh Mint X",
+    "valor": 127.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_8_1777923009.webp"
+  },
+  {
+    "id": 9,
+    "nome": "Dunhill On Blue/Red/Silver",
+    "valor": 127.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_9_1777923019.webp"
+  },
+  {
+    "id": 10,
+    "nome": "Dunhill Double Refresh",
+    "valor": 150.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_10_1777923028.webp"
+  },
+  {
+    "id": 11,
+    "nome": "Dunhill",
+    "valor": 150.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_11_1777923034.webp"
+  },
+  {
+    "id": 12,
+    "nome": "Sapoerna",
+    "valor": 170.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_12_1777923040.webp"
+  },
+  {
+    "id": 13,
+    "nome": "Marlboro Box",
+    "valor": 150.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_13_1777923048.webp"
+  },
+  {
+    "id": 14,
+    "nome": "Marlboro Ice",
+    "valor": 150.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_14_1777923334.webp"
+  },
+  {
+    "id": 15,
+    "nome": "Marlboro Maço",
+    "valor": 130.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_15_1777923057.webp"
+  },
+  {
+    "id": 16,
+    "nome": "L&M Kretek",
+    "valor": 135.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_16_1777923068.webp"
+  },
+  {
+    "id": 17,
+    "nome": "L&M First Cut",
+    "valor": 77.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_17_1777923084.webp"
+  },
+  {
+    "id": 18,
+    "nome": "Harmony Luxor",
+    "valor": 127.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_18_1777923097.webp"
+  },
+  {
+    "id": 19,
+    "nome": "Chesterfield Linea",
+    "valor": 115.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_19_1777923106.webp"
+  },
+  {
+    "id": 20,
+    "nome": "Chesterfield Sabor",
+    "valor": 105.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_20_1777923133.webp"
+  },
+  {
+    "id": 21,
+    "nome": "Chesterfield Box",
+    "valor": 97.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_21_1777923145.webp"
+  },
+  {
+    "id": 22,
+    "nome": "Chesterfield Terras",
+    "valor": 87.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_22_1777923159.webp"
+  },
+  {
+    "id": 23,
+    "nome": "Camel Tradicional",
+    "valor": 112.5,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_23_1777923212.webp"
+  },
+  {
+    "id": 26,
+    "nome": "Camel Double",
+    "valor": 150.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_26_1777923511.webp"
+  },
+  {
+    "id": 27,
+    "nome": "Camel Kretek",
+    "valor": 160.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_27_1777924087.webp"
+  },
+  {
+    "id": 28,
+    "nome": "Winston Tradicional",
+    "valor": 90.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_28_1777924106.webp"
+  },
+  {
+    "id": 29,
+    "nome": "Winston Menta Uva",
+    "valor": 100.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_29_1777924187.webp"
+  },
+  {
+    "id": 30,
+    "nome": "Winston Double Menthol",
+    "valor": 122.5,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_30_1777924195.webp"
+  },
+  {
+    "id": 31,
+    "nome": "Marlboro Melancia/Uva",
+    "valor": 155.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_31_1777924204.webp"
+  },
+  {
+    "id": 33,
+    "nome": "Eight",
+    "valor": 45.0,
+    "categoria": "Paraguai",
+    "imagem": "_internal/assets/images/item_33_1777924214.webp"
+  },
+  {
+    "id": 34,
+    "nome": "San Marino",
+    "valor": 60.0,
+    "categoria": "paraguai",
+    "imagem": "_internal/assets/images/item_34_1777924227.webp"
+  },
+  {
+    "id": 35,
+    "nome": "Juriti",
+    "valor": 120.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_35_1777925308.webp"
+  },
+  {
+    "id": 36,
+    "nome": "Luck Strike Sabor",
+    "valor": 127.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_36_1777924251.webp"
+  },
+  {
+    "id": 37,
+    "nome": "Black",
+    "valor": 205.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_37_1777924259.webp"
+  },
+  {
+    "id": 38,
+    "nome": "Super Cola",
+    "valor": 5.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_38_1777924314.webp"
+  },
+  {
+    "id": 39,
+    "nome": "Rothmans Sabor Maco",
+    "valor": 9.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_39_1777924395.webp"
+  },
+  {
+    "id": 40,
+    "nome": "Rothmans Internacional Maco",
+    "valor": 10.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_40_1777924454.webp"
+  },
+  {
+    "id": 41,
+    "nome": "Rothmans Global Maco",
+    "valor": 7.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_41_1777924482.webp"
+  },
+  {
+    "id": 42,
+    "nome": "Rothmans Signature Maco",
+    "valor": 9.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_42_1777924496.webp"
+  },
+  {
+    "id": 43,
+    "nome": "Luck Strike Patterson Maco",
+    "valor": 7.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_43_1777924523.webp"
+  },
+  {
+    "id": 44,
+    "nome": "Luck Strike Sabor Maco",
+    "valor": 12.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_44_1777924549.webp"
+  },
+  {
+    "id": 45,
+    "nome": "Luck Strike Tradicional Maco",
+    "valor": 12.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_45_1777924560.webp"
+  },
+  {
+    "id": 46,
+    "nome": "Luck Strike Fresh Mint X Maco",
+    "valor": 12.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_46_1777924575.webp"
+  },
+  {
+    "id": 48,
+    "nome": "Dunhill On Maco",
+    "valor": 12.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_48_1777924622.webp"
+  },
+  {
+    "id": 49,
+    "nome": "Dunhill Maco",
+    "valor": 15.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_49_1777924639.webp"
+  },
+  {
+    "id": 50,
+    "nome": "Dunhill Sabor",
+    "valor": 15.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_50_1777924657.webp"
+  },
+  {
+    "id": 51,
+    "nome": "Kent Access Maco",
+    "valor": 12.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_51_1777924687.webp"
+  },
+  {
+    "id": 54,
+    "nome": "Chesterfield Terras Maco",
+    "valor": 8.75,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_54_1777924739.webp"
+  },
+  {
+    "id": 55,
+    "nome": "Chesterfield Sabor Maco",
+    "valor": 10.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_55_1777924751.webp"
+  },
+  {
+    "id": 56,
+    "nome": "Chesterfield Linea Maco",
+    "valor": 11.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_56_1777924770.webp"
+  },
+  {
+    "id": 57,
+    "nome": "L&M First Cut Maco",
+    "valor": 7.75,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_57_1777924778.webp"
+  },
+  {
+    "id": 59,
+    "nome": "Marlboro Maço Un",
+    "valor": 13.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_59_1777924870.webp"
+  },
+  {
+    "id": 61,
+    "nome": "Marlboro Box Maco",
+    "valor": 15.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_61_1777924907.webp"
+  },
+  {
+    "id": 62,
+    "nome": "Marlboro Sabor Maco",
+    "valor": 15.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_62_1777924954.webp"
+  },
+  {
+    "id": 63,
+    "nome": "Winston Global Maco",
+    "valor": 8.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_63_1777924979.webp"
+  },
+  {
+    "id": 64,
+    "nome": "Winston Tradicional Maco",
+    "valor": 9.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_64_1777924992.webp"
+  },
+  {
+    "id": 65,
+    "nome": "Winston Double Menthol Maco",
+    "valor": 12.25,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_65_1777925011.webp"
+  },
+  {
+    "id": 66,
+    "nome": "Camel Kretek Maco",
+    "valor": 16.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_66_1777925023.webp"
+  },
+  {
+    "id": 67,
+    "nome": "Camel Melancia/Uva",
+    "valor": 15.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_67_1777925038.webp"
+  },
+  {
+    "id": 69,
+    "nome": "Camel Maco",
+    "valor": 11.25,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_69_1777925069.webp"
+  },
+  {
+    "id": 72,
+    "nome": "Black Maco",
+    "valor": 20.5,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_72_1777925120.webp"
+  },
+  {
+    "id": 73,
+    "nome": "Catoinho",
+    "valor": 110.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_73_1777934541.webp"
+  },
+  {
+    "id": 74,
+    "nome": "Bateria",
+    "valor": 5.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_74_1777934553.webp"
+  },
+  {
+    "id": 75,
+    "nome": "Pilha",
+    "valor": 10.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_75_1777934567.webp"
+  },
+  {
+    "id": 77,
+    "nome": "Isqueiro Bic Grande",
+    "valor": 15.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_77_1777921571.webp"
+  },
+  {
+    "id": 78,
+    "nome": "Cartela Bic Pequeno",
+    "valor": 42.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_78_1777921719.webp"
+  },
+  {
+    "id": 79,
+    "nome": "Água 500 ML",
+    "valor": 3.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_79_1777919851.webp"
+  },
+  {
+    "id": 80,
+    "nome": "Água C/Gás 500 ML",
+    "valor": 4.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_80_1777919761.webp"
+  },
+  {
+    "id": 81,
+    "nome": "Coca-Cola 600 ML",
+    "valor": 7.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_81_1777919346.webp"
+  },
+  {
+    "id": 82,
+    "nome": "Cartela Bic Grande",
+    "valor": 66.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_82_1777921742.webp"
+  },
+  {
+    "id": 83,
+    "nome": "Isqueiro Automatico",
+    "valor": 15.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_83_1777934611.webp"
+  },
+  {
+    "id": 84,
+    "nome": "Juriti Unidade",
+    "valor": 6.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_84_1777925336.webp"
+  },
+  {
+    "id": 88,
+    "nome": "Estilete",
+    "valor": 5.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_88_1777934625.webp"
+  },
+  {
+    "id": 90,
+    "nome": "Guarda-Chuva",
+    "valor": 45.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_90_1777934643.webp"
+  },
+  {
+    "id": 91,
+    "nome": "Seda Zomo - Caixa",
+    "valor": 40.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_91_1777921267.webp"
+  },
+  {
+    "id": 93,
+    "nome": "Rothmans Classic",
+    "valor": 80.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_93_1777934753.webp"
+  },
+  {
+    "id": 98,
+    "nome": "Água 1L",
+    "valor": 5.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_98_1777920180.webp"
+  },
+  {
+    "id": 100,
+    "nome": "Gudan Garam",
+    "valor": 40.0,
+    "categoria": "Paraguai",
+    "imagem": "_internal/assets/images/item_100_1777936329.webp"
+  },
+  {
+    "id": 102,
+    "nome": "Winston Global",
+    "valor": 80.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_102_1777934877.webp"
+  },
+  {
+    "id": 103,
+    "nome": "Fumo Trevo",
+    "valor": 9.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_103_1777936337.webp"
+  },
+  {
+    "id": 105,
+    "nome": "Coca-Cola 2L",
+    "valor": 15.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_105_1777919461.webp"
+  },
+  {
+    "id": 109,
+    "nome": "L&M Kretek Maco",
+    "valor": 13.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_109_1777936358.webp"
+  },
+  {
+    "id": 110,
+    "nome": "Recibo",
+    "valor": 10.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_110_1777936379.webp"
+  },
+  {
+    "id": 114,
+    "nome": "Caneta CD",
+    "valor": 5.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_114_1777936387.webp"
+  },
+  {
+    "id": 115,
+    "nome": "Convenção 2L",
+    "valor": 9.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_115_1777919979.webp"
+  },
+  {
+    "id": 116,
+    "nome": "Fanta 2L",
+    "valor": 15.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_116_1777919990.webp"
+  },
+  {
+    "id": 118,
+    "nome": "Monster Sabores",
+    "valor": 14.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_118_1777920189.webp"
+  },
+  {
+    "id": 119,
+    "nome": "Vela Glitter",
+    "valor": 5.99,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_119_1777936397.webp"
+  },
+  {
+    "id": 120,
+    "nome": "Cabo de Carregador",
+    "valor": 20.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_120_1777936425.webp"
+  },
+  {
+    "id": 121,
+    "nome": "Snickers",
+    "valor": 6.0,
+    "categoria": "Comida",
+    "imagem": "_internal/assets/images/item_121_1777936439.webp"
+  },
+  {
+    "id": 122,
+    "nome": "Isqueiro Hiper - Caixa",
+    "valor": 50.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_122_1777920781.webp"
+  },
+  {
+    "id": 125,
+    "nome": "Chesterfiel Box Maco",
+    "valor": 9.75,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_125_1777935250.webp"
+  },
+  {
+    "id": 128,
+    "nome": "Rapé",
+    "valor": 34.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_128_1777936450.webp"
+  },
+  {
+    "id": 129,
+    "nome": "Extensão",
+    "valor": 30.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_129_1777936458.webp"
+  },
+  {
+    "id": 134,
+    "nome": "Isqueiro Bic Mini",
+    "valor": 5.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_134_1777921593.webp"
+  },
+  {
+    "id": 135,
+    "nome": "Sampoerna Maço",
+    "valor": 17.0,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_135_1777935524.webp"
+  },
+  {
+    "id": 136,
+    "nome": "Papel Juriti - Caixa",
+    "valor": 50.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_136_1777920915.webp"
+  },
+  {
+    "id": 137,
+    "nome": "Corretivo",
+    "valor": 3.5,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_137_1777936807.webp"
+  },
+  {
+    "id": 139,
+    "nome": "Marlboro Selecition Maço",
+    "valor": 92.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_139_1777936486.webp"
+  },
+  {
+    "id": 140,
+    "nome": "Marlboro Select Maço unidade",
+    "valor": 9.25,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_140_1777936495.webp"
+  },
+  {
+    "id": 143,
+    "nome": "Gift",
+    "valor": 45.0,
+    "categoria": "Paraguai",
+    "imagem": "_internal/assets/images/item_143_1777936518.webp"
+  },
+  {
+    "id": 148,
+    "nome": "Oi",
+    "valor": 40.0,
+    "categoria": "Paraguai",
+    "imagem": "_internal/assets/images/item_148_1777936532.webp"
+  },
+  {
+    "id": 150,
+    "nome": "Coca-Cola Pequena",
+    "valor": 3.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_150_1777919370.webp"
+  },
+  {
+    "id": 151,
+    "nome": "Fita",
+    "valor": 7.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_151_1777936542.webp"
+  },
+  {
+    "id": 152,
+    "nome": "Enforca Gato",
+    "valor": 2.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_152_1777936550.webp"
+  },
+  {
+    "id": 155,
+    "nome": "Caneta Bic",
+    "valor": 3.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_155_1777936795.webp"
+  },
+  {
+    "id": 156,
+    "nome": "Carteira",
+    "valor": 20.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_156_1777936823.webp"
+  },
+  {
+    "id": 157,
+    "nome": "Carregador Completo",
+    "valor": 40.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_157_1777936657.webp"
+  },
+  {
+    "id": 161,
+    "nome": "Isqueiro Solto - Hiper",
+    "valor": 2.0,
+    "categoria": "Material",
+    "imagem": "_internal/assets/images/item_161_1777921456.webp"
+  },
+  {
+    "id": 162,
+    "nome": "Coca-Cola Lata",
+    "valor": 5.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_162_1777919234.webp"
+  },
+  {
+    "id": 165,
+    "nome": "Caixa De Som",
+    "valor": 250.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_165_1777921033.webp"
+  },
+  {
+    "id": 166,
+    "nome": "Winston Red 8 Maco",
+    "valor": 9.25,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_166_1777936702.webp"
+  },
+  {
+    "id": 169,
+    "nome": "Palheiro",
+    "valor": 14.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_169_1777936919.webp"
+  },
+  {
+    "id": 170,
+    "nome": "Barbeador",
+    "valor": 6.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_170_1777936933.webp"
+  },
+  {
+    "id": 171,
+    "nome": "Marlboro Selection Box Unidade",
+    "valor": 11.25,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_171_1777936965.webp"
+  },
+  {
+    "id": 172,
+    "nome": "Marlboro Selection Box",
+    "valor": 112.5,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_172_1777936994.webp"
+  },
+  {
+    "id": 173,
+    "nome": "Harmony Luxo Maco",
+    "valor": 12.75,
+    "categoria": "Marlboro",
+    "imagem": "_internal/assets/images/item_173_1777937009.webp"
+  },
+  {
+    "id": 174,
+    "nome": "Raquete",
+    "valor": 35.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_174_1777937381.webp"
+  },
+  {
+    "id": 175,
+    "nome": "Bolsa G Transparente",
+    "valor": 45.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_175_1777937575.webp"
+  },
+  {
+    "id": 178,
+    "nome": "Cadeado Mini",
+    "valor": 10.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_178_1777937520.webp"
+  },
+  {
+    "id": 180,
+    "nome": "Carvão",
+    "valor": 50.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_180_1777937415.webp"
+  },
+  {
+    "id": 181,
+    "nome": "Bolacha",
+    "valor": 4.0,
+    "categoria": "Comida",
+    "imagem": "_internal/assets/images/item_181_1777937627.webp"
+  },
+  {
+    "id": 186,
+    "nome": "Cadarço",
+    "valor": 5.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_186_1777937442.webp"
+  },
+  {
+    "id": 187,
+    "nome": "Mascara",
+    "valor": 2.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_187_1777937467.webp"
+  },
+  {
+    "id": 188,
+    "nome": "Gatorade",
+    "valor": 8.0,
+    "categoria": "Bebida",
+    "imagem": "_internal/assets/images/item_188.webp"
+  },
+  {
+    "id": 189,
+    "nome": "Rothmans Classic Maco",
+    "valor": 8.0,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_189.png"
+  },
+  {
+    "id": 190,
+    "nome": "Lucky Strike Curto Maco",
+    "valor": 9.75,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_190.png"
+  },
+  {
+    "id": 191,
+    "nome": "Lucky Strike Curto",
+    "valor": 97.5,
+    "categoria": "Souza Cruz",
+    "imagem": "_internal/assets/images/item_191.png"
+  },
+  {
+    "id": 192,
+    "nome": "Winston Red 8",
+    "valor": 92.5,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_192.png"
+  },
+  {
+    "id": 193,
+    "nome": "Winton Purple Mint",
+    "valor": 10.0,
+    "categoria": "JTI",
+    "imagem": "_internal/assets/images/item_193.png"
+  },
+  {
+    "id": 194,
+    "nome": "Catoinho Unidade",
+    "valor": 5.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_194.png"
+  },
+  {
+    "id": 195,
+    "nome": "Papel Juriti Unidade",
+    "valor": 2.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_195.png"
+  },
+  {
+    "id": 196,
+    "nome": "Cortador de Unha Grande",
+    "valor": 7.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_196.png"
+  },
+  {
+    "id": 197,
+    "nome": "Cortador de Unha Pequeno",
+    "valor": 5.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_197.png"
+  },
+  {
+    "id": 198,
+    "nome": "Fluido",
+    "valor": 30.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_198.png"
+  },
+  {
+    "id": 199,
+    "nome": "Gas de Isqueiro",
+    "valor": 30.0,
+    "categoria": "Outros",
+    "imagem": "_internal/assets/images/item_199.png"
+  }
+]
