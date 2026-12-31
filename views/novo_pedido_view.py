@@ -44,7 +44,7 @@ class NovoPedidoView:
 
         label_btn = "Editar Pedido" if pedido_existente else "Resumo do Pedido"
 
-        self.resumo_button = ft.ElevatedButton(
+        self.resumo_button = ft.Button(
             content=ft.Text(label_btn),
             height=44,
             disabled=total_inicial == 0,
@@ -184,7 +184,7 @@ class NovoPedidoView:
             border_radius=8,
             bgcolor=BG_MAIN,
             border_color=BG_CARD,
-            content_padding=ft.padding.symmetric(0, 4),
+            content_padding=ft.Padding.symmetric(vertical=0, horizontal=4),
             keyboard_type=ft.KeyboardType.NUMBER,
         )
 
@@ -193,13 +193,13 @@ class NovoPedidoView:
             padding=14,
             border_radius=18,
             bgcolor=BG_CARD,
-            border=ft.border.all(1, PRIMARY if qtd_atual > 0 else BG_CARD),
+            border=ft.Border.all(1, PRIMARY if qtd_atual > 0 else BG_CARD),
         )
 
         def atualizar_ui():
             qtd = self.controller.get_qtd(item_id)
             qtd_field.value = str(qtd)
-            card.border = ft.border.all(1, PRIMARY if qtd > 0 else BG_CARD)
+            card.border = ft.Border.all(1, PRIMARY if qtd > 0 else BG_CARD)
             total = self.controller.calcular_total()
             self.total_text.value = f"R$ {total:.2f}"
             self.resumo_button.disabled = total == 0
@@ -230,7 +230,7 @@ class NovoPedidoView:
             else:
                 self.controller.carrinho[item_id] = nova_qtd
             # atualiza tudo sem mexer no field (usuário ainda está digitando)
-            card.border = ft.border.all(1, PRIMARY if nova_qtd > 0 else BG_CARD)
+            card.border = ft.Border.all(1, PRIMARY if nova_qtd > 0 else BG_CARD)
             total = self.controller.calcular_total()
             self.total_text.value = f"R$ {total:.2f}"
             self.resumo_button.disabled = total == 0
@@ -266,7 +266,7 @@ class NovoPedidoView:
                         ft.Text(item["nome"], weight=ft.FontWeight.BOLD, size=14),
                         ft.Container(height=5),
                         ft.Container(
-                            padding=ft.padding.symmetric(4, 10),
+                            padding=ft.Padding.symmetric(vertical=4, horizontal=10),
                             bgcolor=tag_color,
                             border_radius=20,
                             content=ft.Text(item.get("categoria", ""), size=11, color=TEXT_PRIMARY),
@@ -360,7 +360,7 @@ class NovoPedidoView:
 
                     # TÍTULO
                     ft.Container(
-                        padding=ft.padding.only(20, 16, 20, 8),
+                        padding=ft.Padding.only(left=20, top=16, right=20, bottom=8),
                         content=ft.Text(
                             "SELECIONE OS ITENS",
                             size=12,
@@ -378,7 +378,7 @@ class NovoPedidoView:
 
                     # FOOTER
                     ft.Container(
-                        margin=ft.margin.all(16),
+                        margin=ft.Margin.all(16),
                         padding=20,
                         bgcolor=BG_CARD,
                         border_radius=28,

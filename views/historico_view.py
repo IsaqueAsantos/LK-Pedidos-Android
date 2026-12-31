@@ -80,7 +80,7 @@ class HistoricoView:
             e.control.page.update()
 
         return ft.Container(
-            padding=ft.padding.symmetric(16, 14),
+            padding=ft.Padding.symmetric(vertical=16, horizontal=14),
             bgcolor=BG_CARD,
             border_radius=16,
             content=ft.Column(
@@ -118,7 +118,7 @@ class HistoricoView:
                                 vertical_alignment=ft.CrossAxisAlignment.CENTER,
                                 controls=[
                                     ft.Container(
-                                        padding=ft.padding.symmetric(5, 12),
+                                        padding=ft.Padding.symmetric(vertical=5, horizontal=12),
                                         border_radius=20,
                                         bgcolor="#2E7D32",
                                         content=ft.Text(

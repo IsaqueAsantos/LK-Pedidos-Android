@@ -13,7 +13,7 @@ class AtualizacoesView:
 
         self._status_icon  = ft.Ref[ft.Icon]()
         self._status_text  = ft.Ref[ft.Text]()
-        self._btn_ref      = ft.Ref[ft.ElevatedButton]()
+        self._btn_ref      = ft.Ref[ft.Button]()
         self._btn_text_ref = ft.Ref[ft.Text]()
         self._btn_icon_ref = ft.Ref[ft.Icon]()
         self._progress_ref = ft.Ref[ft.ProgressBar]()
@@ -236,7 +236,7 @@ class AtualizacoesView:
                                 ),
 
                                 # botão
-                                ft.ElevatedButton(
+                                ft.Button(
                                     ref=self._btn_ref,
                                     height=48,
                                     width=L(380),

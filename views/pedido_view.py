@@ -35,7 +35,7 @@ class PedidosView:
                 controls=[
                     ft.Text("Nenhum pedido ativo", style=font_text(), color=TEXT_MUTED),
                     ft.Container(height=24),
-                    ft.ElevatedButton(
+                    ft.Button(
                         content=ft.Text("+  Novo Pedido", color=TEXT_SECONDARY, weight=ft.FontWeight.BOLD),
                         width=L(290),
                         height=56,
@@ -126,7 +126,7 @@ class PedidosView:
     def _card_pedido(self, pedido):
         status_ref = ft.Ref[ft.Container]()
         status_text_ref = ft.Ref[ft.Text]()
-        btn_avancar_ref = ft.Ref[ft.ElevatedButton]()
+        btn_avancar_ref = ft.Ref[ft.Button]()
         btn_text_ref = ft.Ref[ft.Text]()
 
         proximos = PedidoController.STATUSES
@@ -167,7 +167,7 @@ class PedidosView:
                 avancar(e, pid)
 
         return ft.Container(
-            padding=ft.padding.symmetric(20, 16),
+            padding=ft.Padding.symmetric(vertical=20, horizontal=16),
             bgcolor=BG_CARD,
             border_radius=18,
             content=ft.Column(
@@ -202,7 +202,7 @@ class PedidosView:
                             ),
                             ft.Container(
                                 ref=status_ref,
-                                padding=ft.padding.symmetric(6, 14),
+                                padding=ft.Padding.symmetric(vertical=6, horizontal=14),
                                 border_radius=20,
                                 bgcolor=self._status_color(status_atual),
                                 content=ft.Row(
@@ -275,7 +275,7 @@ class PedidosView:
                                         on_click=lambda e, p=pedido: self.app.show_view("NovoPedidoView", pedido=p),
                                     ),
                                     *(
-                                        [ft.ElevatedButton(
+                                        [ft.Button(
                                             ref=btn_avancar_ref,
                                             bgcolor=btn_bgcolor,
                                             content=ft.Text(
@@ -305,7 +305,7 @@ class PedidosView:
                     ft.Row(
                         spacing=10,
                         controls=[
-                            ft.ElevatedButton(
+                            ft.Button(
                                 expand=True,
                                 on_click=lambda e, p=pedido: self._abrir_nf(p),
                                 content=ft.Row(
@@ -327,7 +327,7 @@ class PedidosView:
                                     elevation=0,
                                 ),
                             ),
-                            ft.ElevatedButton(
+                            ft.Button(
                                 expand=True,
                                 content=ft.Row(
                                     alignment=ft.MainAxisAlignment.CENTER,
@@ -408,7 +408,7 @@ class PedidosView:
                                     ft.Text("Pedidos Ativos", style=font_header(), color=TEXT_PRIMARY),
                                 ],
                             ),
-                            ft.ElevatedButton(
+                            ft.Button(
                                 visible=tem_pedidos,
                                 content=ft.Row(
                                     spacing=6,

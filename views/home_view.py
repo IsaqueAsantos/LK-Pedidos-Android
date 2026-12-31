@@ -47,7 +47,7 @@ class HomeView:
         self.drawer = ft.Container(
             width=L(300),
             top=0, bottom=0, left=-300,
-            padding=ft.padding.only(left=20, right=20, top=10, bottom=20),
+            padding=ft.Padding.only(left=20, right=20, top=10, bottom=20),
             bgcolor="#0E1625",
             shadow=ft.BoxShadow(
                 blur_radius=24,
@@ -84,7 +84,7 @@ class HomeView:
     def _menu_item(self, text, icon, route):
         return ft.Container(
             height=72,
-            padding=ft.padding.symmetric(horizontal=16),
+            padding=ft.Padding.symmetric(horizontal=16),
             border_radius=14,
             bgcolor=BG_CARD,
             ink=True,
@@ -124,7 +124,7 @@ class HomeView:
             expand=True,
             controls=[
                 ft.Container(
-                    padding=ft.padding.only(bottom=20),
+                    padding=ft.Padding.only(bottom=20),
                     content=ft.Row(
                         alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
                         controls=[
@@ -249,7 +249,7 @@ class HomeView:
 
         inner = ft.Container(
             width=L(560),
-            padding=ft.padding.only(left=28, right=28, top=24, bottom=20),
+            padding=ft.Padding.only(left=28, right=28, top=24, bottom=20),
             content=ft.Column(
                 horizontal_alignment=ft.CrossAxisAlignment.START,
                 spacing=2,
@@ -278,7 +278,7 @@ class HomeView:
         )
 
         return ft.Container(
-            padding=ft.padding.only(top=48, bottom=12),
+            padding=ft.Padding.only(top=48, bottom=12),
             alignment=ft.Alignment(0, 0),
             content=inner,
         )
@@ -288,7 +288,7 @@ class HomeView:
     def _build_frase_card(self) -> ft.Control:
         inner = ft.Container(
             width=L(560),
-            padding=ft.padding.symmetric(horizontal=18, vertical=14),
+            padding=ft.Padding.symmetric(horizontal=18, vertical=14),
             border_radius=16,
             bgcolor=ft.Colors.with_opacity(0.55, BG_CARD),
             border=ft.Border(

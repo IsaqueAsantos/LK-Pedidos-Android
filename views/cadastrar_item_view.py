@@ -172,7 +172,7 @@ class CadastrarView:
                 controls=[
                     ft.Container(
                         alignment=ft.Alignment(0, 0),
-                        padding=ft.padding.symmetric(horizontal=16),
+                        padding=ft.Padding.symmetric(horizontal=16),
                         content=ft.Column(
                             width=L(350),
                             spacing=24,
@@ -215,7 +215,7 @@ class CadastrarView:
                                                     spacing=12,
                                                     controls=[
                                                         self._preview_container,
-                                                        ft.ElevatedButton(
+                                                        ft.Button(
                                                             height=124,
                                                             width=165,
                                                             bgcolor=BG_CARD_HOVER,
@@ -259,7 +259,7 @@ class CadastrarView:
                                                     ],
                                                 ),
 
-                                                ft.ElevatedButton(
+                                                ft.Button(
                                                     height=48,
                                                     width=L(300),
                                                     bgcolor=PRIMARY,

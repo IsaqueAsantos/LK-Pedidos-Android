@@ -141,7 +141,7 @@ class ItensView:
                     ft.Container(
                         alignment=ft.Alignment(-1, 0),
                         content=ft.Container(
-                            padding=ft.padding.symmetric(4, 8),
+                            padding=ft.Padding.symmetric(vertical=4, horizontal=8),
                             bgcolor=tag_color,
                             border_radius=20,
                             content=ft.Text(

@@ -18,7 +18,7 @@ class NfPreviewDialog(ft.Stack):
         self.on_close = on_close
 
         self._status_ref = ft.Ref[ft.Text]()
-        self._btn_ref    = ft.Ref[ft.ElevatedButton]()
+        self._btn_ref    = ft.Ref[ft.Button]()
 
         nota_texto = montar_nota(pedido)
         preview_width = LARGURA * 8  # ~288px
@@ -36,7 +36,7 @@ class NfPreviewDialog(ft.Stack):
 
         preview = ft.Container(
             width=preview_width + 10,
-            padding=ft.padding.only(left=8, top=16, bottom=16),
+            padding=ft.Padding.only(left=8, top=16, bottom=16),
             bgcolor=ft.Colors.WHITE,
             border_radius=4,
             content=ft.Text(
@@ -50,7 +50,7 @@ class NfPreviewDialog(ft.Stack):
 
         modal = ft.Container(
             width=modal_width,
-            padding=ft.padding.only(left=12, right=12, top=20, bottom=20),
+            padding=ft.Padding.only(left=12, right=12, top=20, bottom=20),
             bgcolor=BG_CARD,
             border_radius=20,
             content=ft.Column(
@@ -74,7 +74,7 @@ class NfPreviewDialog(ft.Stack):
                     ft.Container(
                         width=preview_width,
                         height=610,
-                        border=ft.border.all(
+                        border=ft.Border.all(
                             1, ft.Colors.with_opacity(0.15, ft.Colors.BLACK)
                         ),
                         border_radius=4,
@@ -94,7 +94,7 @@ class NfPreviewDialog(ft.Stack):
                         text_align=ft.TextAlign.CENTER,
                     ),
 
-                    ft.ElevatedButton(
+                    ft.Button(
                         ref=self._btn_ref,
                         content=ft.Row(
                             alignment=ft.MainAxisAlignment.CENTER,
