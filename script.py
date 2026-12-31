@@ -13,6 +13,8 @@ from views.historico_view import HistoricoView
 from services.updater_service import get_current_version, limpar_antigos
 from utils import resource_path, preparar_dados, TELA
 from ui.theme import BG_MAIN
+from ui.responsivo import adaptar
+from utils import ANDROID
 
 
 class App:
@@ -64,7 +66,10 @@ class App:
             view.restaurar(*self._estado_itens)
 
         # ── 3. renderiza e atualiza a página ──────────────────────────────────
-        self.container.content = view.render()
+        tela = view.render()
+        if ANDROID:
+            adaptar(tela, self.page.width or 360)
+        self.container.content = tela
         self.page.update()
 
         # ── 4. monta a nova view (inicia o relógio) ─────────────────────
