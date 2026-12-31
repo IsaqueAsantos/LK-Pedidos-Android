@@ -1,23 +1,4 @@
-# Token de autenticação — nunca versionar
-updater_config.json
-notes.txt
-gerar_release.py
-
-# Cache do Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Pasta de exports gerados pelo app
-exports/
-
-# Ambientes virtuais
-venv/
 .venv/
-env/
-
-# pastas de controle
-dist
-_internal
-build
+build/
+__pycache__/
+updater_config.json

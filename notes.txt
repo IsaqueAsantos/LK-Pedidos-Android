@@ -1,0 +1,26 @@
+Criar tag 
+
+git tag -a v0.9.9 -m "Versão 0.9.9"
+git push origin v0.9.9
+
+commit
+
+git add .
+git commit -m "versao de prd"
+git push
+
+criar .exe
+
+pyinstaller script.spec    yy
+
+remover
+git tag -d v1.4.0
+
+add
+git tag v1.5.1
+git push origin v1.5.1
+
+
+Rode pyinstaller script.spec --noconfirm
+Rode python gerar_release.py, que cria dist/LK-1.5.0.zip sem pedidos nem histórico.
+Crie a release com a tag v1.5.0 e anexe esse arquivo.
