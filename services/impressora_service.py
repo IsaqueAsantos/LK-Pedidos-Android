@@ -1,3 +1,4 @@
+from contextlib import nullcontext
 import re
 import time
 
@@ -90,14 +91,16 @@ def montar_nota(pedido: dict) -> str:
     return "\n".join(_limpar(l) for l in linhas)
 
 
-def imprimir_nota(pedido: dict, porta: str = PORTA_COM, baudrate: int = BAUDRATE):
+def imprimir_nota(pedido: dict, porta: str = PORTA_COM, baudrate: int = BAUDRATE, destino=None):
     """Envia a nota para a impressora térmica via serial/Bluetooth."""
-    import serial
+    if destino is None:
+        import serial
 
     texto  = montar_nota(pedido)
     linhas = texto.splitlines()
 
-    with serial.Serial(porta, baudrate, timeout=1) as imp:
+    with (nullcontext(destino) if destino is not None
+          else serial.Serial(porta, baudrate, timeout=1)) as imp:
         time.sleep(1)
         imp.write(b"\x1B\x40")  # reset
         imp.write(b"\n")

@@ -1,4 +1,4 @@
-from utils import L
+from utils import L, ANDROID
 import asyncio
 import flet as ft
 from ui.theme import *
@@ -62,6 +62,9 @@ class PedidoVozDialog(ft.Stack):
     def gravar(self):
         self.linhas = []
         self.aviso.value = ""
+        if ANDROID:
+            self._ditar()
+            return
         try:
             self.gravador.iniciar()
         except Exception as ex:
@@ -74,6 +77,18 @@ class PedidoVozDialog(ft.Stack):
                     'três Coca 600 e um Dunhill maço"', color=TEXT_MUTED),
         ]
         self.botoes.controls = [ft.ElevatedButton(content=ft.Text("Concluir"), on_click=self._concluir)]
+
+    def _ditar(self):
+        campo = ft.TextField(multiline=True, min_lines=3, autofocus=True,
+                             label="Toque no microfone do teclado e fale")
+        self.corpo.controls = [
+            ft.Text('Ex.: "dois Marlboro Box e um Dunhill maço"', color=TEXT_MUTED), campo]
+
+        def entender(e):
+            self._mostrar(campo.value or "")
+            self.update()
+
+        self.botoes.controls = [ft.ElevatedButton(content=ft.Text("Entender pedido"), on_click=entender)]
 
     async def _concluir(self, e):
         audio = self.gravador.parar()

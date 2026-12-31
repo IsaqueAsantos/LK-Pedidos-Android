@@ -1,3 +1,6 @@
+import base64
+import io
+from utils import ANDROID
 import flet as ft
 import threading
 from ui.theme import *
@@ -137,11 +140,27 @@ class NfPreviewDialog(ft.Stack):
             self.page.update()
         self.on_close()
 
+    async def _imprimir_celular(self):
+        try:
+            dados = io.BytesIO()
+            imprimir_nota(self.pedido, destino=dados)
+            url = "rawbt:base64," + base64.b64encode(dados.getvalue()).decode()
+            await ft.UrlLauncher().launch_url(url)
+            self._status_ref.current.value = "Enviado para o RawBT"
+        except Exception as ex:
+            self._status_ref.current.value = f"Instale o app RawBT. Erro: {ex}"
+        self._btn_ref.current.disabled = False
+        self.page.update()
+
     def _imprimir(self, e):
         self._btn_ref.current.disabled = True
         self._status_ref.current.value = "Conectando à impressora..."
         self._status_ref.current.color = TEXT_MUTED
         self.page.update()
+
+        if ANDROID:
+            self.page.run_task(self._imprimir_celular)
+            return
 
         def _run():
             try:
