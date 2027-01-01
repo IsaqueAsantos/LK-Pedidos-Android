@@ -174,7 +174,7 @@ class PedidosView:
                 spacing=10,
                 controls=[
                     # ── CLIENTE + STATUS ──
-                    ft.Row(
+                    ft.Row(wrap=True, run_spacing=10,
                         alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
                         vertical_alignment=ft.CrossAxisAlignment.CENTER,
                         controls=[
@@ -388,7 +388,7 @@ class PedidosView:
             content=ft.Column(
                 expand=True,
                 controls=[
-                    ft.Row(
+                    ft.Row(wrap=True, run_spacing=10,
                         alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
                         vertical_alignment=ft.CrossAxisAlignment.CENTER,
                         controls=[

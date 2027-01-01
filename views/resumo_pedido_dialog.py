@@ -1,4 +1,4 @@
-from utils import L
+from utils import L, ANDROID
 import flet as ft
 from ui.theme import *
 from ui.tag_colors import get_tag_color
@@ -105,6 +105,12 @@ class ResumoPedidoDialog(ft.Stack):
                 ],
             ),
         )
+
+        if ANDROID:  # com o teclado aberto, o resumo rola em vez de espremer
+            modal.height = None
+            modal.margin = 12
+            modal.content.scroll = ft.ScrollMode.AUTO
+            modal.content.tight = True
 
         self.controls = [
             overlay,

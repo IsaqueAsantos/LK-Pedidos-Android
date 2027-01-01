@@ -115,7 +115,7 @@ class ItensView:
                         clip_behavior=ft.ClipBehavior.ANTI_ALIAS,
                         content=ft.Image(
                             src=imagem_src(item.get("imagem", "")),  # ← sem os.path.abspath
-                            fit="cover",
+                            fit="contain",
                             width=largura,
                             error_content=ft.Container(
                                 bgcolor=BG_CARD,

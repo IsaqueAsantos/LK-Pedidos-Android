@@ -1,4 +1,4 @@
-from utils import L
+from utils import L, ANDROID
 from utils import imagem_src
 import asyncio
 import flet as ft
@@ -254,7 +254,7 @@ class NovoPedidoView:
                     clip_behavior=ft.ClipBehavior.ANTI_ALIAS,
                     content=ft.Image(
                         src=imagem_src(item.get("imagem", "")),
-                        fit="cover",
+                        fit="contain",
                         error_content=ft.Icon(ft.Icons.IMAGE_NOT_SUPPORTED_OUTLINED, color=TEXT_MUTED),
                     ),
                 ),
@@ -290,6 +290,12 @@ class NovoPedidoView:
                 ),
             ],
         )
+        if ANDROID:  # nome em cima; preço e quantidade embaixo
+            imagem, espaco, nome, compra = card.content.controls
+            card.content = ft.Column(spacing=10, controls=[
+                ft.Row(controls=[imagem, espaco, nome]),
+                ft.Row(alignment=ft.MainAxisAlignment.SPACE_BETWEEN, controls=compra.controls),
+            ])
         return card
     # ================= VIEW =================
     def render(self):
@@ -332,6 +338,7 @@ class NovoPedidoView:
                                     controls=[
                                         ft.TextField(
                                             hint_text="Digite o nome do produto",
+                                            expand=True,
                                             bgcolor=BG_CARD,
                                             border_radius=20,
                                             border_color=BG_CARD,
