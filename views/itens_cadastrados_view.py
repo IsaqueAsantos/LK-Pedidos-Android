@@ -1,3 +1,4 @@
+from utils import ANDROID, TELA
 from utils import imagem_src
 import asyncio
 import flet as ft
@@ -95,8 +96,11 @@ class ItensView:
         valor_final = item["valor"] - item.get("desconto", 0)
         tag_color = get_tag_color(item.get("categoria"), PRIMARY)
 
+        # no celular, um cartão por linha ocupando a tela
+        largura = TELA["largura"] - 40 if ANDROID else CARD_WIDTH
+
         return ft.Container(
-            width=CARD_WIDTH,
+            width=largura,
             height=CARD_HEIGHT,
             padding=14,
             bgcolor=BG_CARD,
@@ -112,7 +116,7 @@ class ItensView:
                         content=ft.Image(
                             src=imagem_src(item.get("imagem", "")),  # ← sem os.path.abspath
                             fit="cover",
-                            width=CARD_WIDTH,
+                            width=largura,
                             error_content=ft.Container(
                                 bgcolor=BG_CARD,
                                 content=ft.Icon(
