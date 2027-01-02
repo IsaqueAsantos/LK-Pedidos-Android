@@ -196,7 +196,13 @@ class ResumoPedidoDialog(ft.Stack):
             if ANDROID:
                 esquerda = cartao.content.controls[0]
                 esquerda.expand = True
-                esquerda.controls[0].wrap = True
+                linha_nome = esquerda.controls[0]
+                _, marca = linha_nome.controls
+                linha_nome.controls = [ft.Text(p, weight=ft.FontWeight.BOLD)
+                                       for p in item["nome"].split()] + [marca]
+                linha_nome.spacing = 4
+                linha_nome.run_spacing = 2
+                linha_nome.wrap = True
             self.itens_list.controls.append(cartao)
 
         self.subtotal_text.value = f"R$ {subtotal:.2f}"

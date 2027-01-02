@@ -350,8 +350,9 @@ class HomeView:
         if has_bg and ANDROID:  # imagem inteira, sem cortar as laterais
             return ft.Container(
                 top=0, left=0, right=0, bottom=0,
-                alignment=ft.Alignment(0, 0.75),
-                content=ft.Image(src=BG_PATH, fit="contain", width=TELA["largura"]),
+                alignment=ft.Alignment(0, 1),
+                content=ft.Image(src=BG_PATH, fit="cover", width=TELA["largura"],
+                                 height=TELA["largura"] * 1.2),
             )
         if has_bg:
             return ft.Container(

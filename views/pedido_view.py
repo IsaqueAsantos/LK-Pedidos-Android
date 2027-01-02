@@ -124,6 +124,20 @@ class PedidosView:
         threading.Thread(target=_run, daemon=True).start()
 
     def _card_pedido(self, pedido):
+        cartao = self._montar_card(pedido)
+        if ANDROID:
+            partes = cartao.content.controls
+            for n, linha in enumerate(partes):
+                if (isinstance(linha, ft.Row) and linha.wrap
+                        and isinstance(linha.controls[0], ft.Column)):
+                    total, acoes = linha.controls
+                    acoes.controls[-1].expand = True
+                    partes[n] = ft.Column(
+                        spacing=10, controls=[total, acoes],
+                        horizontal_alignment=ft.CrossAxisAlignment.STRETCH)
+        return cartao
+
+    def _montar_card(self, pedido):
         status_ref = ft.Ref[ft.Container]()
         status_text_ref = ft.Ref[ft.Text]()
         btn_avancar_ref = ft.Ref[ft.Button]()
