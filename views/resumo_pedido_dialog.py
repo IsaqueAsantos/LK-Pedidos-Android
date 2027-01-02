@@ -141,7 +141,7 @@ class ResumoPedidoDialog(ft.Stack):
                     )
                 ]
 
-            self.itens_list.controls.append(
+            cartao = (
                 ft.Container(
                     padding=12,
                     border_radius=14,
@@ -193,6 +193,11 @@ class ResumoPedidoDialog(ft.Stack):
                     ),
                 )
             )
+            if ANDROID:
+                esquerda = cartao.content.controls[0]
+                esquerda.expand = True
+                esquerda.controls[0].wrap = True
+            self.itens_list.controls.append(cartao)
 
         self.subtotal_text.value = f"R$ {subtotal:.2f}"
         self.desconto_valor_text.value = f"- R$ {desconto_total:.2f}"

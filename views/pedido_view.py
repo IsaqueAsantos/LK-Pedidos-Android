@@ -205,7 +205,7 @@ class PedidosView:
                                 padding=ft.Padding.symmetric(vertical=6, horizontal=14),
                                 border_radius=20,
                                 bgcolor=self._status_color(status_atual),
-                                content=ft.Row(
+                                content=ft.Row(alignment=ft.MainAxisAlignment.CENTER, 
                                     spacing=4,
                                     controls=[
                                         ft.Icon(ft.Icons.CIRCLE, size=8, color=ft.Colors.WHITE),
@@ -249,6 +249,7 @@ class PedidosView:
 
                     # ── TOTAL + AÇÕES ──
                     ft.Row(
+                        wrap=True, run_spacing=10,
                         alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
                         vertical_alignment=ft.CrossAxisAlignment.CENTER,
                         controls=[
@@ -410,7 +411,7 @@ class PedidosView:
                             ),
                             ft.Button(
                                 visible=tem_pedidos,
-                                content=ft.Row(
+                                content=ft.Row(alignment=ft.MainAxisAlignment.CENTER, 
                                     spacing=6,
                                     controls=[
                                         ft.Icon(ft.Icons.ADD, color=ft.Colors.WHITE, size=18),

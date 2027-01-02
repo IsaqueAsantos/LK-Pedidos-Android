@@ -1,3 +1,4 @@
+from utils import ANDROID, TELA
 from utils import L
 import flet as ft
 import asyncio
@@ -346,6 +347,12 @@ class HomeView:
 
     def _build_bg(self):
         has_bg = Path(BG_PATH).exists()
+        if has_bg and ANDROID:  # imagem inteira, sem cortar as laterais
+            return ft.Container(
+                top=0, left=0, right=0, bottom=0,
+                alignment=ft.Alignment(0, 0.75),
+                content=ft.Image(src=BG_PATH, fit="contain", width=TELA["largura"]),
+            )
         if has_bg:
             return ft.Container(
                 # posicionamento absoluto: gruda em todas as bordas

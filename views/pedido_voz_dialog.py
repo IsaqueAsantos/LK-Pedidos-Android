@@ -1,3 +1,4 @@
+from utils import TELA
 from utils import L, ANDROID
 import asyncio
 import flet as ft
@@ -170,6 +171,12 @@ class PedidoVozDialog(ft.Stack):
                 ft.IconButton(icon=ft.Icons.DELETE_OUTLINE, icon_color=ft.Colors.RED_400, on_click=remover),
             ]),
         ]
+        if ANDROID:
+            dropdown.width = TELA["largura"] - 80
+            rotulo, campos = bloco.controls
+            _, _, apagar = campos.controls
+            bloco.controls = [rotulo, dropdown,
+                              ft.Row(controls=[ft.Text("Quantidade:"), qtd, apagar])]
         self.linhas.append(linha)
         self.corpo.controls.append(bloco)
 

@@ -1,3 +1,4 @@
+from utils import ANDROID
 from utils import L
 import flet as ft
 from ui.theme import *
@@ -79,7 +80,8 @@ class HistoricoView:
             )
             e.control.page.update()
 
-        return ft.Container(
+        cartao = ft.Container(
+            on_click=toggle,
             padding=ft.Padding.symmetric(vertical=16, horizontal=14),
             bgcolor=BG_CARD,
             border_radius=16,
@@ -149,6 +151,16 @@ class HistoricoView:
                 ],
             ),
         )
+
+        if ANDROID:  # libera espaço para a seta e o valor
+            topo = cartao.content.controls[0]
+            cliente, direita = topo.controls
+            cliente.expand = True
+            cliente.controls[1].expand = True
+            direita.controls[0].visible = False
+            for linha in itens_resumo.controls:
+                linha.controls[0].expand = True
+        return cartao
 
     def _grupo_data(self, data, pedidos):
         return ft.Column(
